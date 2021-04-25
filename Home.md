@@ -1,1 +1,1 @@
-Welcome to the blockCipher-mode wiki!
+Welcome to the block-cipher-mode wiki!
